@@ -3,8 +3,7 @@
 # Hi there 👋 I'm Anastasia
 
 👩🏻‍💻 Software Developer | Java & .NET  
-📍 Based in Madrid, Spain 
-🎓 Higher Technician in Multiplatform Application Development  
+📍 Based in Madrid, Spain 🎓 Higher Technician in Multiplatform Application Development  
 
 ---
 
@@ -47,8 +46,8 @@ I enjoy building structured, efficient, and scalable applications, especially on
 Here are some things I’ve worked on:
 
 - 🔹 **[Medigest](https://github.com/Anastasiabrat/Medigest)**
-- Desktop Clinical Management System (CMS) developed in C# and WPF with a local MySQL database.
-- It centralizes patient records, appointments with notifications, and automated invoice generation (PDF) in a secure, high-performance environment.
+  Desktop Clinical Management System (CMS) developed in C# and WPF with a local MySQL database.
+  It centralizes patient records, appointments with notifications, and automated invoice generation (PDF) in a secure, high-performance environment.
   
   <!--Sistema de gestión clínica (CMS) de escritorio desarrollado en C# y WPF con base de datos local MySQL.
   Centraliza pacientes, citas con notificaciones y facturación en un entorno seguro de alto rendimiento.-->
