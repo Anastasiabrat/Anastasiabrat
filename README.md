@@ -3,7 +3,7 @@
 # Hi there 👋 I'm Anastasia
 
 👩🏻‍💻 Software Developer | Java & .NET  
-📍 Based in Madrid, Spain<br\>
+📍 Based in Madrid, Spain<br/>
 🎓 Higher Technician in Multiplatform Application Development  
 
 ---
